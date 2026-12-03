@@ -4,6 +4,7 @@
 }*/
 @import url('https://fonts.googleapis.com/css2?family=Flow+Circular&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Redacted+Script:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
 .filler {
   /*font-family: "Flow Circular", system-ui
   font-size:90%;*/
@@ -13,7 +14,7 @@
   line-height:130%;
 }
 /*-------------------------------------------------------- SEMANTIC TAGS ---------*/
-body{background:white;}
+body{background:white;/*font-family:"EB Garamond", serif;*/}
 h3{margin-top:.5em;}
 /*-------------------------------------------------------- NAVIGATION ---------*/
 
@@ -35,7 +36,7 @@ h3{margin-top:.5em;}
 	display:block;
 }
 #page{
-	padding:5% 12%;
+	padding:4% 12%;
 	/*margin-top:-150px;*/
 }
 #navi{
@@ -77,18 +78,19 @@ h3{margin-top:.5em;}
 }
 .page img{
 	max-height:500px;
-	max-width:100;
+	max-width:100%;
 	margin: 1em auto 1em auto;
 	box-shadow:2px 5px 15px lightgrey;
 	background-size:cover;
 }
+
 .portfolio{
 	text-align:center;
 	padding:0 1.5em !important;
 }
 .active {
 	font-weight:bold;
-	border-left:solid 1px grey;
+	border-left:solid 1px grey !important;
 }
 .card-header{
 	background:rgba(0,0,0,.015) !important;
