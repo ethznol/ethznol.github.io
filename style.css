@@ -4,7 +4,27 @@
 }*/
 @import url('https://fonts.googleapis.com/css2?family=Flow+Circular&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Redacted+Script:wght@300;400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Oxygen:wght@300;400;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Fauna+One&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Monda:wght@400..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&family=Assistant:wght@200..800&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Averia+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Yellowtail&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Birthstone+Bounce:wght@400;500&family=Luxurious+Script&family=Mea+Culpa&display=swap');
+
+
+
 .filler {
   /*font-family: "Flow Circular", system-ui
   font-size:90%;*/
@@ -14,8 +34,41 @@
   line-height:130%;
 }
 /*-------------------------------------------------------- SEMANTIC TAGS ---------*/
-body{background:white;/*font-family:"EB Garamond", serif;*/}
-h3{margin-top:.5em;}
+h3{margin-top:.5em; margin-left:-.25em;}
+h2{margin:.1em .25em;}
+h1{
+	margin-top:.3em;
+	margin-left:-.3em;
+	font-size:400%;
+	font-style:italic;
+	font-weight:900;
+	font-family:birthstone bounce;
+}
+h2{
+	font-family:crimson text, serif;
+	text-transform:uppercase;
+}
+
+h3, h4, h5{
+	font-family:crimson text, serif;
+	font-style:oblique;
+	font-size:195%;
+}
+
+body {
+	background:white;
+	font-family:libre baskerville, sans-serif;
+	line-height:170%;
+	font-size:80%
+}
+
+p{
+	font-weight:light;
+	padding-left:.25em;
+}
+
+#pitch{font-size:180%;}
+.portfolio h4 {font-style:normal;text-transform:uppercase;}
 /*-------------------------------------------------------- NAVIGATION ---------*/
 
 /*-------------------------------------------------------- HOMEPAGE IMAGES ---------*/
@@ -53,6 +106,7 @@ h3{margin-top:.5em;}
 #navi nav .nav-link {
 	padding-left:2em;
 }
+#navi .nav-link:hover {font-weight:900;}
 #navi>a{
 	font-size:110%;
 }
@@ -75,25 +129,61 @@ h3{margin-top:.5em;}
 }
 .page{
 	padding:.5em 1em;
+	position:relative;
 }
-.page img{
+.page img, .page video{
 	max-height:500px;
 	max-width:100%;
 	margin: 1em auto 1em auto;
 	box-shadow:2px 5px 15px lightgrey;
 	background-size:cover;
 }
+.page img:hover, .page video:hover{box-shadow:2px 5px 15px darkgrey;}
 
 .portfolio{
 	text-align:center;
 	padding:0 1.5em !important;
 }
 .active {
-	font-weight:bold;
+	font-family:crimson text;
+	font-weight:800;
+	font-size:140% !important;
 	border-left:solid 1px grey !important;
 }
 .card-header{
-	background:rgba(0,0,0,.015) !important;
+	background:rgba(0,0,0,.0) !important;
+	background-image: linear-gradient(to right, rgba(0,0,0,.005), rgba(0,0,0,.03)) !important;
+	font-weight:bold;
+	font-size:110%;
+	font-style:oblique;
+}
+.link img{
+	border-radius:50%;
+	height:40px;
+	position:absolute;
+	right:45px;
+	top:20px;
+}
+.link img:hover{
+	filter:brightness(90%);
+}
+
+.badge-pill {
+	background:rgba(0,0,0,.08);
+	padding:.25em .5em;
+	margin:0 .15em;
+	font-size:90%;
+}
+.badge-pill:hover {
+	background:gainsboro;
+}
+.card{border-radius:0;}
+.SWOTcard .point{font-weight:bold;margin-bottom:.25em;}
+.SWOTcard .ex{font-size:90%;}
+.SWOTcard .card{min-height:100%;}
+div.tooltipster{
+	display:inline;
+	position:relative;
 }
 /*-------------------------------------------------------- BREAKPOINTS ---------*/
 /*--lg--*/
